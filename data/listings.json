@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T00:07:04.248365+00:00",
+  "generated_at": "2026-11-29T08:00:28.959370+00:00",
   "source_count": 30,
   "listing_count": 5064,
   "scrape_mode": "rotation",
   "preserve_existing": true,
   "scraped_sources": [
-    "m3t3orites"
+    "Michael Farmer Meteorites"
   ],
   "preserved_sources": [
     "SV Meteorites",
@@ -35,6 +35,7 @@
     "WWMeteorites",
     "Meteor Center",
     "Collecting Meteorites",
+    "m3t3orites",
     "Michael Farmer Meteorites",
     "OuterSpacer Meteorites"
   ],
@@ -49,9 +50,12 @@
     "date": "2026-11-29",
     "source": "open.er-api.com"
   },
-  "rotation_index": 27,
+  "rotation_index": 28,
   "rotation_total": 30,
-  "rotation_key": "1558",
+  "rotation_key": "1559",
+  "empty_refresh_preserved_sources": [
+    "Michael Farmer Meteorites"
+  ],
   "listings": [
     {
       "id": "55422b550f6b5092",
