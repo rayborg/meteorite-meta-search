@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T17:59:49.923039+00:00",
+  "generated_at": "2026-12-20T21:05:19.832402+00:00",
   "source_count": 30,
   "listing_count": 5079,
   "scrape_mode": "rotation",
   "preserve_existing": true,
   "scraped_sources": [
-    "PolandMET"
+    "KD Meteorites"
   ],
   "preserved_sources": [
     "SV Meteorites",
@@ -29,6 +29,7 @@
     "Buy Meteorite",
     "BuyMeteorites.com",
     "JC Meteorite Collection",
+    "PolandMET",
     "KD Meteorites",
     "Meteorite Recon",
     "WWMeteorites",
@@ -49,9 +50,12 @@
     "date": "2026-12-20",
     "source": "open.er-api.com"
   },
-  "rotation_index": 21,
+  "rotation_index": 22,
   "rotation_total": 30,
-  "rotation_key": "1612",
+  "rotation_key": "1613",
+  "empty_refresh_preserved_sources": [
+    "KD Meteorites"
+  ],
   "listings": [
     {
       "id": "55422b550f6b5092",
