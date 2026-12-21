@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T06:34:37.607004+00:00",
+  "generated_at": "2026-12-21T16:20:43.080238+00:00",
   "source_count": 30,
   "listing_count": 5078,
   "scrape_mode": "rotation",
   "preserve_existing": true,
   "scraped_sources": [
-    "WWMeteorites"
+    "Meteor Center"
   ],
   "preserved_sources": [
     "SV Meteorites",
@@ -32,6 +32,7 @@
     "PolandMET",
     "KD Meteorites",
     "Meteorite Recon",
+    "WWMeteorites",
     "Meteor Center",
     "Collecting Meteorites",
     "m3t3orites",
@@ -49,9 +50,12 @@
     "date": "2026-12-21",
     "source": "open.er-api.com"
   },
-  "rotation_index": 24,
+  "rotation_index": 25,
   "rotation_total": 30,
-  "rotation_key": "1615",
+  "rotation_key": "1616",
+  "empty_refresh_preserved_sources": [
+    "Meteor Center"
+  ],
   "listings": [
     {
       "id": "55422b550f6b5092",
