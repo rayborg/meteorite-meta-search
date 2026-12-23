@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-23T11:56:22.338568+00:00",
+  "generated_at": "2026-12-23T18:16:21.464095+00:00",
   "source_count": 30,
   "listing_count": 5091,
   "scrape_mode": "rotation",
   "preserve_existing": true,
   "scraped_sources": [
-    "BAITYLIA"
+    "Meteorite Exchange"
   ],
   "preserved_sources": [
     "SV Meteorites",
     "Meteorlab",
+    "BAITYLIA",
     "Meteorite Exchange",
     "FossilEra",
     "Prehistoric Fossils Meteorites",
@@ -49,9 +50,12 @@
     "date": "2026-12-23",
     "source": "open.er-api.com"
   },
-  "rotation_index": 2,
+  "rotation_index": 3,
   "rotation_total": 30,
-  "rotation_key": "1623",
+  "rotation_key": "1624",
+  "empty_refresh_preserved_sources": [
+    "Meteorite Exchange"
+  ],
   "listings": [
     {
       "id": "55422b550f6b5092",
