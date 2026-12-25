@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T16:54:17.096140+00:00",
+  "generated_at": "2026-12-25T21:42:32.990550+00:00",
   "source_count": 30,
   "listing_count": 5075,
   "scrape_mode": "rotation",
   "preserve_existing": true,
   "scraped_sources": [
-    "IMPACTIKA"
+    "SkyFall Meteorites"
   ],
   "preserved_sources": [
     "SV Meteorites",
@@ -20,7 +20,6 @@
     "Aerolite Meteorites",
     "Astro West",
     "IMPACTIKA",
-    "SkyFall Meteorites",
     "Meteolovers",
     "justMETEORITES",
     "Mini Museum Meteorites",
@@ -50,12 +49,9 @@
     "date": "2026-12-25",
     "source": "open.er-api.com"
   },
-  "rotation_index": 11,
+  "rotation_index": 12,
   "rotation_total": 30,
-  "rotation_key": "1632",
-  "empty_refresh_preserved_sources": [
-    "IMPACTIKA"
-  ],
+  "rotation_key": "1633",
   "listings": [
     {
       "id": "55422b550f6b5092",
@@ -1975,10 +1971,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "skyfall_meteorites",
-      "scraped_at": "2026-12-18T23:57:24.203218+00:00",
+      "scraped_at": "2026-12-25T21:42:27.800976+00:00",
       "first_seen_at": "2026-06-16T05:40:22.672797+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-18T23:57:24.203218+00:00",
+      "last_verified_at": "2026-12-25T21:42:27.800976+00:00",
       "metbull_code": "30390",
       "metbull_status": "Official",
       "metbull_type": "Enst achon-ung",
@@ -107019,10 +107015,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "skyfall_meteorites",
-      "scraped_at": "2026-12-18T23:57:19.391347+00:00",
+      "scraped_at": "2026-12-25T21:42:23.456553+00:00",
       "first_seen_at": "2026-06-16T05:40:18.246333+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-18T23:57:19.391347+00:00",
+      "last_verified_at": "2026-12-25T21:42:23.456553+00:00",
       "metbull_code": "30386",
       "metbull_status": "Official",
       "metbull_type": "Martian (shergottite)",
