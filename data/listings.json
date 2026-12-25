@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T02:49:59.013939+00:00",
+  "generated_at": "2026-12-25T09:36:10.943641+00:00",
   "source_count": 30,
-  "listing_count": 5076,
+  "listing_count": 5075,
   "scrape_mode": "rotation",
   "preserve_existing": true,
   "scraped_sources": [
-    "Aerolite Meteorites"
+    "Astro West"
   ],
   "preserved_sources": [
     "SV Meteorites",
@@ -18,7 +18,6 @@
     "The Meteorite Market",
     "Arizona Skies Meteorites",
     "Aerolite Meteorites",
-    "Astro West",
     "IMPACTIKA",
     "SkyFall Meteorites",
     "Meteolovers",
@@ -50,12 +49,9 @@
     "date": "2026-12-25",
     "source": "open.er-api.com"
   },
-  "rotation_index": 9,
+  "rotation_index": 10,
   "rotation_total": 30,
-  "rotation_key": "1630",
-  "empty_refresh_preserved_sources": [
-    "Aerolite Meteorites"
-  ],
+  "rotation_key": "1631",
   "listings": [
     {
       "id": "55422b550f6b5092",
@@ -63957,43 +63953,6 @@
       "price_per_g_usd": 2.6398
     },
     {
-      "id": "478f81bacdb0fbf7",
-      "source": "Astro West",
-      "source_url": "https://astrowest.com/",
-      "url": "https://astrowest.com/products/authentic-43g-gebel-kamil-iron-nickel-meteorite-egypt/",
-      "title": "Gebel Kamil",
-      "canonical_name": "Gebel Kamil",
-      "canonical_name_display": "Gebel Kamil",
-      "canonical_name_status": "metbull_verified",
-      "canonical_name_source": "title",
-      "price": 116.0,
-      "currency": "USD",
-      "weight_g": 43.0,
-      "price_per_g": 2.6977,
-      "meteorite_type": "iron",
-      "subtype": "ATAXITE",
-      "classification_text": "ataxite",
-      "image_url": "https://astrowest.com/wp-content/uploads/2026/10/Gebel-Kamil-Meteorite-AWMET629-2.png",
-      "confidence": "medium",
-      "available": true,
-      "parser": "astro_west",
-      "scraped_at": "2026-12-18T15:27:29.116896+00:00",
-      "first_seen_at": "2026-10-01T19:55:56.271504+00:00",
-      "first_seen_is_baseline": false,
-      "last_verified_at": "2026-12-18T15:27:29.116896+00:00",
-      "image_urls": [
-        "https://astrowest.com/wp-content/uploads/2026/10/Gebel-Kamil-Meteorite-AWMET629-2.png",
-        "https://astrowest.com/wp-content/uploads/2026/10/Gebel-Kamil-Meteorite-AWMET629-2-720x720.png"
-      ],
-      "metbull_code": "52031",
-      "metbull_status": "Official",
-      "metbull_type": "Iron, ungrouped",
-      "price_usd": 116.0,
-      "fx_rate_to_usd": 1.0,
-      "fx_rate_date": "2026-12-25",
-      "price_per_g_usd": 2.6977
-    },
-    {
       "id": "1fae1cadf58acbac",
       "source": "KD Meteorites",
       "source_url": "https://kdmeteorites.com/",
@@ -69625,10 +69584,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "astro_west",
-      "scraped_at": "2026-12-18T15:27:31.717407+00:00",
+      "scraped_at": "2026-12-25T09:35:53.134045+00:00",
       "first_seen_at": "2026-12-18T15:27:31.717407+00:00",
       "first_seen_is_baseline": false,
-      "last_verified_at": "2026-12-18T15:27:31.717407+00:00",
+      "last_verified_at": "2026-12-25T09:35:53.134045+00:00",
       "image_urls": [
         "https://astrowest.com/wp-content/uploads/2026/08/Campo-del-Cielo-AWCAMPO590-new-1.jpg",
         "https://astrowest.com/wp-content/uploads/2026/08/Campo-del-Cielo-AWCAMPO590-new-1-720x720.jpg"
@@ -69681,6 +69640,43 @@
       "fx_rate_to_usd": 1.0,
       "fx_rate_date": "2026-12-25",
       "price_per_g_usd": 2.75
+    },
+    {
+      "id": "bf7d9ec9fda94eb7",
+      "source": "Astro West",
+      "source_url": "https://astrowest.com/",
+      "url": "https://astrowest.com/products/authentic-campo-del-cielo-meteorite-73g-iron-nickel-specimen/",
+      "title": "Campo del Cielo",
+      "canonical_name": "Campo del Cielo",
+      "canonical_name_display": "Campo del Cielo",
+      "canonical_name_status": "metbull_verified",
+      "canonical_name_source": "title",
+      "price": 204.0,
+      "currency": "USD",
+      "weight_g": 74.0,
+      "price_per_g": 2.7568,
+      "meteorite_type": "iron",
+      "subtype": "IAB",
+      "classification_text": "Campo del Cielo, IAB",
+      "image_url": "https://astrowest.com/wp-content/uploads/2026/08/Campo-74g-1.jpg",
+      "confidence": "medium",
+      "available": true,
+      "parser": "astro_west",
+      "scraped_at": "2026-12-25T09:35:55.735969+00:00",
+      "first_seen_at": "2026-12-25T09:35:55.735969+00:00",
+      "first_seen_is_baseline": false,
+      "last_verified_at": "2026-12-25T09:35:55.735969+00:00",
+      "image_urls": [
+        "https://astrowest.com/wp-content/uploads/2026/08/Campo-74g-1.jpg",
+        "https://astrowest.com/wp-content/uploads/2026/08/Campo-74g-1-720x720.jpg"
+      ],
+      "metbull_code": "5247",
+      "metbull_status": "Official",
+      "metbull_type": "Iron, IAB-MG",
+      "price_usd": 204.0,
+      "fx_rate_to_usd": 1.0,
+      "fx_rate_date": "2026-12-25",
+      "price_per_g_usd": 2.7568
     },
     {
       "id": "91d50e62be3fe5dd",
@@ -72705,43 +72701,6 @@
       "fx_rate_to_usd": 1.0,
       "fx_rate_date": "2026-12-25",
       "price_per_g_usd": 12.3418
-    },
-    {
-      "id": "608e52703e445a07",
-      "source": "Astro West",
-      "source_url": "https://astrowest.com/",
-      "url": "https://astrowest.com/products/soledade-meteorite-slice-389-grams/",
-      "title": "Soledade",
-      "canonical_name": "Soledade",
-      "canonical_name_display": "Soledade",
-      "canonical_name_status": "metbull_verified",
-      "canonical_name_source": "title_identity",
-      "price": 5040.0,
-      "currency": "USD",
-      "weight_g": 389.0,
-      "price_per_g": 12.9563,
-      "meteorite_type": "iron",
-      "subtype": "IAB",
-      "classification_text": "octahedrite, IAB",
-      "image_url": "https://astrowest.com/wp-content/uploads/2023/10/Soledade-Meteorite-Slice-A9842-3.jpg",
-      "confidence": "medium",
-      "available": true,
-      "parser": "astro_west",
-      "scraped_at": "2026-12-18T15:27:42.231916+00:00",
-      "first_seen_at": "2026-07-23T18:05:07.374543+00:00",
-      "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-18T15:27:42.231916+00:00",
-      "image_urls": [
-        "https://astrowest.com/wp-content/uploads/2023/10/Soledade-Meteorite-Slice-A9842-3.jpg",
-        "https://astrowest.com/wp-content/uploads/2023/10/Soledade-Meteorite-Slice-A9842-3-720x720.jpg"
-      ],
-      "metbull_code": "23662",
-      "metbull_status": "Official",
-      "metbull_type": "Iron, IAB-MG",
-      "price_usd": 5040.0,
-      "fx_rate_to_usd": 1.0,
-      "fx_rate_date": "2026-12-25",
-      "price_per_g_usd": 12.9563
     },
     {
       "id": "a081110681397c05",
