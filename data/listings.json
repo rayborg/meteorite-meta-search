@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T10:09:53.220553+00:00",
+  "generated_at": "2026-12-29T18:21:19.936846+00:00",
   "source_count": 30,
   "listing_count": 5075,
   "scrape_mode": "rotation",
   "preserve_existing": true,
   "scraped_sources": [
-    "Collecting Meteorites"
+    "m3t3orites"
   ],
   "preserved_sources": [
     "SV Meteorites",
@@ -34,7 +34,7 @@
     "Meteorite Recon",
     "WWMeteorites",
     "Meteor Center",
-    "m3t3orites",
+    "Collecting Meteorites",
     "Michael Farmer Meteorites",
     "OuterSpacer Meteorites"
   ],
@@ -49,9 +49,9 @@
     "date": "2026-12-29",
     "source": "open.er-api.com"
   },
-  "rotation_index": 26,
+  "rotation_index": 27,
   "rotation_total": 30,
-  "rotation_key": "1647",
+  "rotation_key": "1648",
   "listings": [
     {
       "id": "55422b550f6b5092",
@@ -7249,10 +7249,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:01.545061+00:00",
+      "scraped_at": "2026-12-29T18:20:27.450712+00:00",
       "first_seen_at": "2026-07-25T01:17:36.588406+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:01.545061+00:00",
+      "last_verified_at": "2026-12-29T18:20:27.450712+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/cumberland01a.jpg",
         "http://www.m3t3orites.com/meteorites/img/cumberland01b.jpg"
@@ -23152,10 +23152,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:06.325909+00:00",
+      "scraped_at": "2026-12-29T18:20:32.296069+00:00",
       "first_seen_at": "2026-07-25T01:17:41.208988+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:06.325909+00:00",
+      "last_verified_at": "2026-12-29T18:20:32.296069+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/dhofar007-02a.jpg",
         "http://www.m3t3orites.com/meteorites/img/dhofar007-02b.jpg"
@@ -23189,10 +23189,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:06.324040+00:00",
+      "scraped_at": "2026-12-29T18:20:32.293167+00:00",
       "first_seen_at": "2026-07-25T01:17:41.206040+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:06.324040+00:00",
+      "last_verified_at": "2026-12-29T18:20:32.293167+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/dhofar007-01a.jpg",
         "http://www.m3t3orites.com/meteorites/img/dhofar007-01b.jpg"
@@ -41647,10 +41647,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:20.612726+00:00",
+      "scraped_at": "2026-12-29T18:20:46.818130+00:00",
       "first_seen_at": "2026-07-25T01:17:55.114899+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:20.612726+00:00",
+      "last_verified_at": "2026-12-29T18:20:46.818130+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/nwa5956-07a.jpg",
         "http://www.m3t3orites.com/meteorites/img/nwa5956-07b.jpg"
@@ -41684,10 +41684,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:20.614736+00:00",
+      "scraped_at": "2026-12-29T18:20:46.821111+00:00",
       "first_seen_at": "2026-07-25T01:17:55.118108+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:20.614736+00:00",
+      "last_verified_at": "2026-12-29T18:20:46.821111+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/nwa5956-08a.jpg",
         "http://www.m3t3orites.com/meteorites/img/nwa5956-08b.jpg"
@@ -59531,10 +59531,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:22.998873+00:00",
+      "scraped_at": "2026-12-29T18:20:49.244510+00:00",
       "first_seen_at": "2026-07-25T01:17:57.379526+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:22.998873+00:00",
+      "last_verified_at": "2026-12-29T18:20:49.244510+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/nwa4945-5365a.jpg",
         "http://www.m3t3orites.com/meteorites/img/nwa4945-5365b.jpg"
@@ -59568,10 +59568,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:22.996917+00:00",
+      "scraped_at": "2026-12-29T18:20:49.241473+00:00",
       "first_seen_at": "2026-07-25T01:17:57.376368+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:22.996917+00:00",
+      "last_verified_at": "2026-12-29T18:20:49.241473+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/nwa4945-1324a.jpg",
         "http://www.m3t3orites.com/meteorites/img/nwa4945-1324b.jpg"
@@ -59605,10 +59605,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:22.994915+00:00",
+      "scraped_at": "2026-12-29T18:20:49.238390+00:00",
       "first_seen_at": "2026-07-25T01:17:57.373164+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:22.994915+00:00",
+      "last_verified_at": "2026-12-29T18:20:49.238390+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/nwa4945-993a.jpg",
         "http://www.m3t3orites.com/meteorites/img/nwa4945-993b.jpg"
@@ -91196,10 +91196,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:13.486446+00:00",
+      "scraped_at": "2026-12-29T18:20:39.551988+00:00",
       "first_seen_at": "2026-07-25T01:17:48.250253+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:13.486446+00:00",
+      "last_verified_at": "2026-12-29T18:20:39.551988+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/dhofar081-01a.jpg",
         "http://www.m3t3orites.com/meteorites/img/dhofar081-01b.jpg"
@@ -106790,10 +106790,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:15.867969+00:00",
+      "scraped_at": "2026-12-29T18:20:41.957476+00:00",
       "first_seen_at": "2026-07-25T01:17:50.610958+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:15.867969+00:00",
+      "last_verified_at": "2026-12-29T18:20:41.957476+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/dg476-03a.jpg",
         "http://www.m3t3orites.com/meteorites/img/dg476-03b.jpg"
@@ -107190,10 +107190,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:18.245730+00:00",
+      "scraped_at": "2026-12-29T18:20:44.361403+00:00",
       "first_seen_at": "2026-07-25T01:17:52.860867+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:18.245730+00:00",
+      "last_verified_at": "2026-12-29T18:20:44.361403+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/la002-01a.jpg",
         "http://www.m3t3orites.com/meteorites/img/la002-01b.jpg"
@@ -120129,10 +120129,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:32.480434+00:00",
+      "scraped_at": "2026-12-29T18:20:58.900576+00:00",
       "first_seen_at": "2026-07-25T01:18:06.845541+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:32.480434+00:00",
+      "last_verified_at": "2026-12-29T18:20:58.900576+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/menow01a.jpg",
         "http://www.m3t3orites.com/meteorites/img/menow01b.jpg"
@@ -129999,10 +129999,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:30.114777+00:00",
+      "scraped_at": "2026-12-29T18:20:56.516776+00:00",
       "first_seen_at": "2026-07-25T01:18:04.568336+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:30.114777+00:00",
+      "last_verified_at": "2026-12-29T18:20:56.516776+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/kerilis01a.jpg",
         "http://www.m3t3orites.com/meteorites/img/kerilis01b.jpg"
@@ -144812,10 +144812,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:25.364988+00:00",
+      "scraped_at": "2026-12-29T18:20:51.660172+00:00",
       "first_seen_at": "2026-07-25T01:17:59.850634+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:25.364988+00:00",
+      "last_verified_at": "2026-12-29T18:20:51.660172+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/farmington01a.jpg",
         "http://www.m3t3orites.com/meteorites/img/farmington01b.jpg"
@@ -152334,10 +152334,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:27.735487+00:00",
+      "scraped_at": "2026-12-29T18:20:54.098893+00:00",
       "first_seen_at": "2026-07-25T01:18:02.318118+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:27.735487+00:00",
+      "last_verified_at": "2026-12-29T18:20:54.098893+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/thika07a.jpg",
         "http://www.m3t3orites.com/meteorites/img/thika07b.jpg"
@@ -152371,10 +152371,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:27.736870+00:00",
+      "scraped_at": "2026-12-29T18:20:54.101093+00:00",
       "first_seen_at": "2026-07-25T01:18:02.320404+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:27.736870+00:00",
+      "last_verified_at": "2026-12-29T18:20:54.101093+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/thika08a.jpg",
         "http://www.m3t3orites.com/meteorites/img/thika08b.jpg"
@@ -152573,10 +152573,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:27.734045+00:00",
+      "scraped_at": "2026-12-29T18:20:54.096646+00:00",
       "first_seen_at": "2026-07-25T01:18:02.315753+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:27.734045+00:00",
+      "last_verified_at": "2026-12-29T18:20:54.096646+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/thika06a.jpg",
         "http://www.m3t3orites.com/meteorites/img/thika06b.jpg"
@@ -174189,10 +174189,10 @@
       "confidence": "medium",
       "available": true,
       "parser": "m3t3orites",
-      "scraped_at": "2026-12-22T04:28:39.628222+00:00",
+      "scraped_at": "2026-12-29T18:21:06.101654+00:00",
       "first_seen_at": "2026-07-25T01:18:13.804609+00:00",
       "first_seen_is_baseline": true,
-      "last_verified_at": "2026-12-22T04:28:39.628222+00:00",
+      "last_verified_at": "2026-12-29T18:21:06.101654+00:00",
       "image_urls": [
         "http://www.m3t3orites.com/meteorites/img/albin01a.jpg",
         "http://www.m3t3orites.com/meteorites/img/albin01b.jpg"
