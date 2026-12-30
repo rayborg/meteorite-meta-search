@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T04:30:11.096106+00:00",
+  "generated_at": "2026-12-30T12:22:07.000062+00:00",
   "source_count": 30,
   "listing_count": 5075,
   "scrape_mode": "rotation",
   "preserve_existing": true,
   "scraped_sources": [
-    "OuterSpacer Meteorites"
+    "SV Meteorites"
   ],
   "preserved_sources": [
     "SV Meteorites",
@@ -36,7 +36,8 @@
     "Meteor Center",
     "Collecting Meteorites",
     "m3t3orites",
-    "Michael Farmer Meteorites"
+    "Michael Farmer Meteorites",
+    "OuterSpacer Meteorites"
   ],
   "exchange_rates": {
     "base": "USD",
@@ -49,9 +50,12 @@
     "date": "2026-12-30",
     "source": "open.er-api.com"
   },
-  "rotation_index": 29,
+  "rotation_index": 0,
   "rotation_total": 30,
-  "rotation_key": "1650",
+  "rotation_key": "1651",
+  "empty_refresh_preserved_sources": [
+    "SV Meteorites"
+  ],
   "listings": [
     {
       "id": "55422b550f6b5092",
