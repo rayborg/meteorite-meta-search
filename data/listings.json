@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-31T15:54:22.097271+00:00",
+  "generated_at": "2026-12-31T21:36:46.033280+00:00",
   "source_count": 30,
   "listing_count": 5073,
   "scrape_mode": "rotation",
   "preserve_existing": true,
   "scraped_sources": [
-    "FossilEra"
+    "Prehistoric Fossils Meteorites"
   ],
   "preserved_sources": [
     "SV Meteorites",
     "Meteorlab",
     "BAITYLIA",
     "Meteorite Exchange",
+    "FossilEra",
     "Prehistoric Fossils Meteorites",
     "Galactic Stone & Ironworks",
     "The Meteorite Market",
@@ -49,9 +50,12 @@
     "date": "2026-12-31",
     "source": "open.er-api.com"
   },
-  "rotation_index": 4,
+  "rotation_index": 5,
   "rotation_total": 30,
-  "rotation_key": "1655",
+  "rotation_key": "1656",
+  "empty_refresh_preserved_sources": [
+    "Prehistoric Fossils Meteorites"
+  ],
   "listings": [
     {
       "id": "55422b550f6b5092",
